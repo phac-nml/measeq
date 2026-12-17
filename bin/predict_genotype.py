@@ -235,7 +235,11 @@ def main():
    csv_out = args.output
    with open(csv_out, "w", newline="") as csvfile:
        fieldnames = list(predictions[0].keys())
-       writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+       writer = csv.DictWriter(
+           csvfile,
+           fieldnames=fieldnames,
+           lineterminator="\n"
+        )
        writer.writeheader()
        writer.writerows(predictions)
 

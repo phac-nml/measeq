@@ -3,7 +3,15 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v1.3.3] - 2026-11-xx
+## [v1.3.4] - 2026-12-17
+
+Small bugfix to how the predictions.csv is written so that line endings are consistent and viewable with `cat`
+
+### `Adjusted`
+
+- Adding explicit '\n' line endings to predict_genotype.py dictwriter [PR #60](https://github.com/phac-nml/measeq/pull/60)
+
+## [v1.3.3] - 2026-11-06
 
 Small adjustment to Illumina Freebayes variant quality filtering for mixed sites where the reference allele was favoured. No indel changes noted in test dataset with this update.
 
@@ -406,6 +414,7 @@ Small addition of Picard MarkDuplicates workflow along with some new tests
 
 - MeaSeq pipeline created and initial code added
 
+[v1.3.4]: https://github.com/phac-nml/measeq/releases/tag/1.3.4
 [v1.3.3]: https://github.com/phac-nml/measeq/releases/tag/1.3.3
 [v1.3.2]: https://github.com/phac-nml/measeq/releases/tag/1.3.2
 [v1.3.1]: https://github.com/phac-nml/measeq/releases/tag/1.3.1
