@@ -31,11 +31,11 @@
 
 ## Current Updates
 
-### _2026-08-20_ Summary
+### _2026-12-19_ Summary
 
-Full release version 1.3.1! Pipeline supports equivalent Illumina and Nanopore workflows allowing whole genome or amplicon sequencing analysis. The MeaSeq workflow generates whole genome consensus sequences, N450 sequences and reporting information, DSId hashing and assigning, and a final QC report. It can be run with a single reference or with the genotyping predictions and a config setup containing a user's preferred references.
+Full release version 1.3.4! Pipeline supports equivalent Illumina and Nanopore workflows allowing whole genome or amplicon sequencing analysis. The MeaSeq workflow generates whole genome consensus sequences, N450 sequences and reporting information, DSId hashing and assigning, and a final QC report. It can be run with a single reference or with the genotyping predictions and a config setup containing a user's preferred references.
 
-Release version 1.3.1 adds support for gzipped DSId input files and tracking for DSId database version used for each sample.
+Release version 1.3.4 adds support for gzipped DSId input files and tracking for DSId database version used for each sample.
 
 > [!WARNING]
 > Major change in version 1.3.0 is the update of [Clair3](https://github.com/HKU-BAL/Clair3/tree/main#v200--feb-9-2026--major-release) from `1.2.0` to `2.0.2`. This should only affect users running with a `--local_model` where they'll need to download the new pytorch models locally. Specifying the model name on the command line will download the pytorch model for the run.

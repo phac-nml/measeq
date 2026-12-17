@@ -414,6 +414,7 @@ Small addition of Picard MarkDuplicates workflow along with some new tests
 
 - MeaSeq pipeline created and initial code added
 
+[v1.3.4]: https://github.com/phac-nml/measeq/releases/tag/1.3.3
 [v1.3.3]: https://github.com/phac-nml/measeq/releases/tag/1.3.3
 [v1.3.2]: https://github.com/phac-nml/measeq/releases/tag/1.3.2
 [v1.3.1]: https://github.com/phac-nml/measeq/releases/tag/1.3.1
